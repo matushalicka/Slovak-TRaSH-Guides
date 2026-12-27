@@ -1,10 +1,12 @@
 {
   "json_paths": {
     "radarr": {
-      "custom_formats": ["docs/json/radarr/cf"]
+      "custom_formats": ["docs/json/radarr/cf"],
+      "custom_format_groups": ["docs/json/radarr/cf-groups"]
     },
     "sonarr": {
-      "custom_formats": ["docs/json/sonarr/cf"]
+      "custom_formats": ["docs/json/sonarr/cf"],
+      "custom_format_groups": ["docs/json/sonarr/cf-groups"]
     }
   }
 }
