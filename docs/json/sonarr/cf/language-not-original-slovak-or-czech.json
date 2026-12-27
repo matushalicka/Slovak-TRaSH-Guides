@@ -1,0 +1,40 @@
+{
+  "trash_id": "bb01aaaf-b030-4ed6-a805-24fe91b5b7bf",
+  "trash_scores": {
+    "default": -10000
+  },
+  "name": "Language: Not Original, Slovak or Czech",
+  "includeCustomFormatWhenRenaming": false,
+  "specifications": [
+    {
+      "name": "Not Original",
+      "implementation": "LanguageSpecification",
+      "negate": true,
+      "required": true,
+      "fields": {
+        "value": -2,
+        "exceptLanguage": false
+      }
+    },
+    {
+      "name": "Not Slovak",
+      "implementation": "LanguageSpecification",
+      "negate": true,
+      "required": true,
+      "fields": {
+        "value": 35,
+        "exceptLanguage": false
+      }
+    },
+    {
+      "name": "Not Czech",
+      "implementation": "LanguageSpecification",
+      "negate": true,
+      "required": true,
+      "fields": {
+        "value": 25,
+        "exceptLanguage": false
+      }
+    }
+  ]
+}

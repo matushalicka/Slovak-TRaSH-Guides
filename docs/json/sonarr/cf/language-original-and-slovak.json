@@ -1,0 +1,30 @@
+{
+  "trash_id": "bba8b639-0a86-43b1-a900-741d8f094c54",
+  "trash_scores": {
+    "default": 9
+  },
+  "name": "Language: Original and Slovak",
+  "includeCustomFormatWhenRenaming": false,
+  "specifications": [
+    {
+      "name": "Original",
+      "implementation": "LanguageSpecification",
+      "negate": false,
+      "required": true,
+      "fields": {
+        "value": -2,
+        "exceptLanguage": false
+      }
+    },
+    {
+      "name": "Slovak",
+      "implementation": "LanguageSpecification",
+      "negate": false,
+      "required": true,
+      "fields": {
+        "value": 35,
+        "exceptLanguage": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "trash_id": "894c743f-f15c-4e1e-a4fd-8bd240761c83",
+  "trash_scores": {
+    "default": 7
+  },
+  "name": "Language: Original",
+  "includeCustomFormatWhenRenaming": false,
+  "specifications": [
+    {
+      "name": "Original",
+      "implementation": "LanguageSpecification",
+      "negate": false,
+      "required": true,
+      "fields": {
+        "value": -2,
+        "exceptLanguage": false
+      }
+    }
+  ]
+}
