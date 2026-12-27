@@ -3,7 +3,7 @@
     "trash_id": "c707370f-db00-4cb0-a6dd-f45bf18b68e0",
     "custom_formats": [
         {
-            "name": "Language: Not Original, Slovak or Czech",
+            "name": "Language: Not Original",
             "trash_id": "df2cc688-034d-4b74-81e5-e4010ddb56c9",
             "required": true
         },
