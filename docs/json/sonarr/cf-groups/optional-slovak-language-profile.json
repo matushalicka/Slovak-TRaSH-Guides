@@ -21,11 +21,6 @@
             "name": "Language: Original and Czech",
             "trash_id": "a2fcbb3a-471e-4fe9-98fc-9f140c860e4a",
             "required": true
-        },
-        {
-            "name": "Language: Original",
-            "trash_id": "af14909c-1db4-4752-9a4c-3de464904f38",
-            "required": true
         }
     ],
     "quality_profiles": {

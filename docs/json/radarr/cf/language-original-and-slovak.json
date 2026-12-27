@@ -25,6 +25,16 @@
         "value": 35,
         "exceptLanguage": false
       }
+    },
+    {
+      "name": "Not Czech",
+      "implementation": "LanguageSpecification",
+      "negate": true,
+      "required": true,
+      "fields": {
+        "value": 25,
+        "exceptLanguage": false
+      }
     }
   ]
 }

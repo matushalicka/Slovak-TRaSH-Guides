@@ -25,6 +25,16 @@
         "value": 25,
         "exceptLanguage": false
       }
+    },
+    {
+      "name": "Not Slovak",
+      "implementation": "LanguageSpecification",
+      "negate": true,
+      "required": true,
+      "fields": {
+        "value": 35,
+        "exceptLanguage": false
+      }
     }
   ]
 }
