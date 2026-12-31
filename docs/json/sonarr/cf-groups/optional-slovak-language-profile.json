@@ -3,8 +3,8 @@
     "trash_id": "4c0f88de-fad7-4ca9-b94d-7484dadba0cc",
     "custom_formats": [
         {
-            "name": "Language: Not Original",
-            "trash_id": "ae575f95ab639ba5d15f663bf019e3e8",
+            "name": "Language: Not Original, Slovak or Czech",
+            "trash_id": "b0f4a546-2eb2-44bc-a6ee-db72d1edde4a",
             "required": true
         },
         {
@@ -18,8 +18,23 @@
             "required": true
         },
         {
+            "name": "Language: Original and Slovak (Undefined)",
+            "trash_id": "52a8a2db-a384-4583-8339-8fe8fd5f42f3",
+            "required": true
+        },
+        {
             "name": "Language: Original and Czech",
             "trash_id": "a2fcbb3a-471e-4fe9-98fc-9f140c860e4a",
+            "required": true
+        },
+        {
+            "name": "Language: Original and Czech (Undefined)",
+            "trash_id": "f8395d18-ce4f-42b1-ad7d-847cfb8c6acf",
+            "required": true
+        },
+        {
+            "name": "Language: Original",
+            "trash_id": "c2dda82e-a954-4cdf-9ca6-f87d6d5dd3ff",
             "required": true
         }
     ],
